@@ -421,3 +421,7 @@ resources are used or vendored anywhere in this repository.
 ## License
 
 [MIT](LICENSE) © Eliseo Robles
+
+---
+
+Built by [Eliseo Robles](https://eliseorobles.com), CTO of [NurivaTech](https://nurivatech.ai). More open-source projects at [eliseorobles.github.io](https://eliseorobles.github.io).
